@@ -37,15 +37,19 @@ If it doesn't look like this go back to left side and you should see the a tab c
 
 ![image](https://github.com/user-attachments/assets/fd78e7d6-1402-4454-b3b8-9827d90d8e12)
 
-10. Now edit the title, description and choose a icon. You can do that with pressing the button next to the default icon. Tap "Load... and find your mod icon. This will open a file dialog. If you already have a icon placed somewhere just that, if not add one. I'm sure you know how to add files via the Windows Explorer/MacOS Finder (idk what Linux uses for filesystem).
+10. Now edit the title, description and choose a icon. You can do that with pressing the button next to the default icon. Tap "Load... and find your mod icon.
+
+This will open a file dialog. If you already have a icon placed somewhere in the source code use that, if not add one. I'm sure you know how to add files via the Windows Explorer/MacOS Finder (idk what Linux uses for filesystem).
 
 ![image](https://github.com/user-attachments/assets/8bb95d57-aa75-4ec4-ad4a-171b3cd1b90c)
 
-11. You can also set the API and Mod Version. API Version is the version of the engine and Mod Version is well the version of the mod.
+11. You can also set the API and Mod Version. The mod version is well the mod version and the API Version is (I think atleast) the Engine's version this is made with. You can check the version either by running the project and looking in the bottom left corner of the screen or if you prefer open the Project Settings and look for the "Version" string under Application/Config.
 
 ![image](https://github.com/user-attachments/assets/8b8ad1b3-d231-4514-a888-561064590dd7)
 
 12. You can also add contributors/credits to the mod config. By default there should be five already. You can either edit them or delete them and add new ones. I won't go into detail with this one as I think it should be simple.
+
+Just click "Add Element" and then a new "Mod Contributor Element appears in the list, click into it and select "New ModContributor" tap on that and it should open. Put everything you need in there.
 
 ![image](https://github.com/user-attachments/assets/6fd8f8c1-bfe6-43c7-a8c1-a62af81a5c16)
 
