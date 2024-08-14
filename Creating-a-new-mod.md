@@ -29,7 +29,7 @@ _**If you know how to use Godot you can skip this part.**_
 
 ![image](https://github.com/user-attachments/assets/f401cb8f-3c58-4bf8-8bc1-537ba485d3e4)
 
-9. On the right side you see the inspector. This shows every node data that can be edited. It should look like this. If some stuff is closed just open it.
+9. On the right side you see the inspector. This shows every node data that can be edited. It should look like this. If any categories are closed simply open them by clicking on them.
 
 ![image](https://github.com/user-attachments/assets/5ca40cd9-6fe7-4464-b4f9-dd0aaaf40071)
 
@@ -37,7 +37,7 @@ If it doesn't look like this go back to left side and you should see the a tab c
 
 ![image](https://github.com/user-attachments/assets/fd78e7d6-1402-4454-b3b8-9827d90d8e12)
 
-10. Now edit the title, description and choose a icon. You can do that with pressing the button next to the default icon. Tap "Load... and find your mod icon.
+10. Now edit the title, description and choose a icon. You can do that with pressing the button next to the default icon. Tap "Load... and find your mod icon. This will open a file dialog. If you already have a icon placed somewhere just that, if not add one. I'm sure you know how to add files via the Windows Explorer/MacOS Finder (idk what Linux uses for filesystem).
 
 ![image](https://github.com/user-attachments/assets/8bb95d57-aa75-4ec4-ad4a-171b3cd1b90c)
 
