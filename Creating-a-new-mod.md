@@ -1,6 +1,6 @@
 1. In order to create those resource packs we have to the source code of the engine and open it in the Godot Engine. Which can be downloaded either on their [Official Site](https://godotengine.org) or on [Steam](https://store.steampowered.com/app/404790/Godot_Engine/).
 
-2. If you have Godot on your computer go to back to the code page, tap the green button labeled with "Code" and tap "Download ZIP". This will download the source code.
+2. If you have Godot on your computer  then go to back to the code page on this repo, tap the green button labeled with "Code" and tap "Download ZIP". This will download the source code.
 
 ![image](https://github.com/user-attachments/assets/1d1284a3-a42e-4ce0-a2fa-5c11dfe4c46e) 
 ![image](https://github.com/user-attachments/assets/60d79f93-64b6-4edf-af71-d8aa3446245e)
