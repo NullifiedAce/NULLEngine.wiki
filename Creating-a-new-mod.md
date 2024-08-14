@@ -1,9 +1,3 @@
-_**NOTE: I haven't touched the modding with this engine that much but the wiki will get updated overtime!**_
-
-NULL Engine handles modding different than Psych or Codename, since NULL Engine is made with Godot and not HaxeFlixel. Godot uses .pck for its resources/assets. These can however not be edited during runtime or in general without using an unpacker. Luckily Godot allows us to use "resource packs" to load new stuff via ProjectSettins.load_resource_pack().
-
-We can make use of resource packs to function as mods allowing us to have one instance of NULL Engine and loading mods with a lot of more stuff like new menus, completely new songs and all that. Though we can only load one mod at a time.
-
 1. In order to create those resource packs we have to the source code of the engine and open it in the Godot Engine. Which can be downloaded either on their [Official Site](https://godotengine.org) or on [Steam](https://store.steampowered.com/app/404790/Godot_Engine/).
 
 2. If you have Godot on your computer go to back to the code page, tap the green button labeled with "Code" and tap "Download ZIP". This will download the source code.
