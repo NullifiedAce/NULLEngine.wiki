@@ -109,4 +109,14 @@ _**If you know how to use Godot you can skip to step 8.**_
 
 ![image](https://github.com/user-attachments/assets/b64881fe-0963-4ea2-9d07-8b8cf2440f59)
 
-Here 
+Here we can enable/disable some stuff:
+- Check for updates: Check if the engine is outdated and prompt the player to update it.
+- Chart Editor on release: If the chart editor is allowed to be used in exported builds.
+- HUD Editor: Enable/Disable the HUD Editor
+- First Launch Menu: Enable/Disable the first launch menu.
+
+![image](https://github.com/user-attachments/assets/7f6b9241-3bdd-4aee-b557-18575a780434)
+
+For working in Godot I recommend disabling "Check For Updates".
+
+Now we're done with creating a mod. It can't be played yet but we will get to that.
