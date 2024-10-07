@@ -8,4 +8,5 @@ NULL Engine handles modding differently than Psych or Codename, since NULL Engin
 We can make use of resource packs to function as mods allowing us to have one instance of NULL Engine and loading mods with a lot of more stuff like new menus, completely new songs and all that. Though we can only load one mod at a time.
 
 ## Tutorials
-- [Creating a new mod (For the built-in Mod Loader)](https://github.com/NULLSonic/NULLEngine/wiki/Creating-a-new-mod)
+- [Creating a new mod (For the built-in Mod Loader)](https://github.com/NULLSonic/NULLEngine/wiki/Creating-a-new-mod#mod-loader-version)
+- [Creating a new mod (For source mods)](https://github.com/NULLSonic/NULLEngine/wiki/Creating-a-new-mod#source-mods-version)
