@@ -9,7 +9,7 @@
 
 3. Extract the source code anywhere you like.
 
-_**If you know how to use Godot you can skip this part.**_
+_**If you know how to use Godot you can skip to step 8.**_
 
 4. Now open up Godot Engine and you should be greeted with an empty. You should see three buttons on the top. Tap the one called "Import".
 
@@ -70,7 +70,7 @@ And that's it you created a mod. It's not yet able to be loaded into NULL Engine
 
 3. Extract the source code anywhere you like.
 
-_**If you know how to use Godot you can skip this part.**_
+_**If you know how to use Godot you can skip to step 8.**_
 
 4. Now open up Godot Engine and you should be greeted with an empty. You should see three buttons on the top. Tap the one called "Import".
 
