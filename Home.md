@@ -1,1 +1,1 @@
-This wiki will update once V1.1.0 releases :)
+This wiki will revceive updates overtime, probably after V1.2.0 releases.
