@@ -1,1 +1,1 @@
-This wiki will revceive updates overtime, probably after V1.2.0 releases.
+Welcome to the official NULL Engine Modding Wiki!
