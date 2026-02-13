@@ -18,11 +18,38 @@ Other things you might want to change before we convert these:
 
 Once you're ready, hit **Convert**. You should see all the animations on the right side. A *.res file will be saved in the *.png and *.xml's folder.
 # Making use of the *.res file
-Head to `scenes > gameplay > characters`, I recommend duplicating the `dad.tscn` file and rename it to something you'd like. Open it and click onto the `AnimatedSprite` node on the left side.
+Head to `scenes > gameplay > characters`, I recommend duplicating the `dad.tscn` file and rename it to something you'd like. Open it and click onto the `AnimatedSprite` node in the Scene Tree on the left side.
 
 <img width="287" height="111" alt="image" src="https://github.com/user-attachments/assets/4bc36110-c66a-469a-95bb-14b49b20419c" />
 
-Once you've selected it look over to the right side of the editor. Under the `AnimatedSprite2D` category look for the **Sprite Frames** and click on the little arrow facing downards. Press **Load...** and go look for your character's *.res file. For a reminder it should be in this folder: `assets > images > gameplay > characters`.
+Once you've selected it look over Node Inspector on the right side of the editor. Under the `AnimatedSprite2D` category look for the **Sprite Frames** and click on the little arrow facing downards. Press **Load...** and go look for your character's *.res file. For a reminder it should be in this folder: `assets > images > gameplay > characters`.
 <img width="353" height="303" alt="image" src="https://github.com/user-attachments/assets/0d02f123-f4d0-4cd5-b4be-67ccdd6972ae" />
 
-Go back to the left side and click onto the `AnimationPlayer` node. This node might be a little complex for Godot beginners so I recommend getting used to it.
+Go back to the Scene Tree and click onto the `AnimationPlayer` node. The animation tab at the bottom should open up now, if not open it by clicking onto **Animation** on the bottom. For each animation you will want to change following animation keys:
+* The AnimatedSprite's animation
+* The offsets for the animation
+* Possibly what frame the animation should start.
+
+Do this for each animation you have.
+
+Lastly click onto the very first node in the Scene Tree and back to the Inspector you might wanna change, I'll quickly got through them here:
+* `Is Animated`: If unchecked, the character will not play any animations at all.
+* `Can Sing`: If unchecked, animations that contain "sing" will not be played.
+* `Is Player`: Check this if your character is a player character
+* `Sing Duration`: Duration how long sing animations last.
+* `Dances`: If unchecked, no idle animations will be played.
+* `Dance Steps`: Add all animations that should play during idling. Eg. GF has two dance steps (danceLeft and danceRight)
+* `Health Icon`: Pretty self explanatory
+* `Health Icon Scale`: Mostly used for pixel icons to scale them up.
+* `Health Icon Filter`: What texture filtering should be applied to the health icon.
+* `Health Icon Frames`: How many frames your icon has (Normal, Defeat, Win)
+* `Health Color`: Pretty self explanatory
+* `Death Character`: Which character the death screen is going to be used when dying as the character.
+* `Death Sound`: Pretty self explanatory
+* `Death Music`: Pretty self explanatory
+* `Retry Sound`: Pretty self explanatory
+* `Voices Path`: What file the game has to look for when loading the vocal tracks.
+* `Character Script Folder`: In what folder a certain character script is located at.
+* `Character Script Name`: The name of the script file.
+
+Once you're done your character is ready to be used.
