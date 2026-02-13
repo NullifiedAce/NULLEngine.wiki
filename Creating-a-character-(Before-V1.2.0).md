@@ -22,4 +22,7 @@ Head to `scenes > gameplay > characters`, I recommend duplicating the `dad.tscn`
 
 <img width="287" height="111" alt="image" src="https://github.com/user-attachments/assets/4bc36110-c66a-469a-95bb-14b49b20419c" />
 
-This not done yet :P
+Once you've selected it look over to the right side of the editor. Under the `AnimatedSprite2D` category look for the **Sprite Frames** and click on the little arrow facing downards. Press **Load...** and go look for your character's *.res file. For a reminder it should be in this folder: `assets > images > gameplay > characters`.
+<img width="353" height="303" alt="image" src="https://github.com/user-attachments/assets/0d02f123-f4d0-4cd5-b4be-67ccdd6972ae" />
+
+Go back to the left side and click onto the `AnimationPlayer` node. This node might be a little complex for Godot beginners so I recommend getting used to it.
